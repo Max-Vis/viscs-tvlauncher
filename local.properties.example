@@ -1,0 +1,7 @@
+# Copy to local.properties and fill in. local.properties is git-ignored.
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+
+# Optional: Nuvio sync for the "Continue watching" row.
+# Without these the row asks you to sign in and stays empty.
+NUVIO_SUPABASE_URL=
+NUVIO_ANON_KEY=

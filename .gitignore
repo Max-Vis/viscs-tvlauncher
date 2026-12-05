@@ -1,0 +1,15 @@
+# Local machine settings and keys — never commit
+local.properties
+
+# Build output
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
